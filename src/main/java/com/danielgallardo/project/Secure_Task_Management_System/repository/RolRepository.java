@@ -1,0 +1,7 @@
+package com.danielgallardo.project.Secure_Task_Management_System.repository;
+
+import com.danielgallardo.project.Secure_Task_Management_System.model.entity.Rol;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface RolRepository extends JpaRepository<Rol, Integer> {
+}
